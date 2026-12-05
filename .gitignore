@@ -1,0 +1,70 @@
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins*
+.packages
+.pub-cache/
+.pub/
+build/
+coverage/
+**/ephemeral/
+
+# Android
+android/.gradle/
+android/.kotlin/
+android/app/build/
+android/captures/
+android/.cxx/
+local.properties
+key.properties
+
+# Windows
+windows/flutter/ephemeral/
+*.exe
+*.dll
+*.pdb
+*.msi
+
+# IDE
+.idea/
+.vscode/
+.vs/
+*.iml
+
+# VPN keys and secrets
+*.conf
+*.wg
+*.key
+*.pem
+*.jks
+*.keystore
+*.p12
+.env
+.env.*
+!.env.example
+secrets/
+
+# Diagnostic logs
+*.log
+TwinRealms_*.txt
+*TwinRealms_CPU_threads.txt
+diagnostics/
+
+# Backups and archives
+backup/
+backups/
+_backup*/
+*.bak
+*.zip
+*.apk
+*.aab
+
+# Operating system
+.DS_Store
+Thumbs.db
+Desktop.ini
+# Patch backups
+/backup-*/
+/build_log.txt
+
+/backup-*/
+/build_log.txt
