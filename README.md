@@ -10,7 +10,7 @@
 | Платформа / Platform | Доступность / Availability |
 | --- | --- |
 | **Android 10+ · ARM64** | [v0.1.4 · Скачать APK / Download APK](https://github.com/ardorian666/twin-realms-release/releases/download/v0.1.4/Twin-Realms-0.1.4-Android-arm64.apk) |
-| **Windows x64** | v0.1.0 готовится к публикации / Not published yet · [Описание](#windows-ru) · [About](#windows-en) |
+| **Windows x64** | [v0.1.0](https://github.com/ardorian666/twin-realms-release/releases/tag/windows-v0.1.0) · [Установщик / Installer](https://github.com/ardorian666/twin-realms-release/releases/download/windows-v0.1.0/TwinRealms-Windows-x64-Setup.exe) · [Переносной ZIP / Portable ZIP](https://github.com/ardorian666/twin-realms-release/releases/download/windows-v0.1.0/TwinRealms-Windows-x64-Portable.zip) |
 
 ---
 
@@ -40,7 +40,7 @@
 
 Два подключения WireGuard в одном клиенте. Можно направить весь трафик через один VPN, а отдельные приложения, сайты или подсети через второй. Профили импортируются из `.conf` один раз и хранятся зашифрованными в вашей учётной записи Windows.
 
-**Статус:** версия v0.1.0 проходит финальную проверку. После публикации оба файла появятся в [Releases](https://github.com/ardorian666/twin-realms-release/releases).
+**Скачать v0.1.0:** [Установщик EXE](https://github.com/ardorian666/twin-realms-release/releases/download/windows-v0.1.0/TwinRealms-Windows-x64-Setup.exe) · [Переносной ZIP](https://github.com/ardorian666/twin-realms-release/releases/download/windows-v0.1.0/TwinRealms-Windows-x64-Portable.zip) · [Описание выпуска](https://github.com/ardorian666/twin-realms-release/releases/tag/windows-v0.1.0)
 
 Выберите **установщик**, если нужен запуск при входе в Windows или автоматическое подключение с последними настройками. Если установка не нужна, распакуйте весь **ZIP** и запустите `TwinRealms.exe`: значок в области уведомлений работает, автозапуск недоступен. Клиент не включает VPN-подписку или ключи; понадобятся ваши файлы WireGuard `.conf`.
 
@@ -72,7 +72,7 @@ See the [release notes](https://github.com/ardorian666/twin-realms-release/relea
 
 Two WireGuard connections in a single client. Route all traffic through one VPN and reserve the second for specific apps, websites, or subnets. Import your `.conf` profiles once; they’re stored encrypted for your Windows account.
 
-**Status:** v0.1.0 is in final review. Both downloads will appear in [Releases](https://github.com/ardorian666/twin-realms-release/releases) once published.
+**Download v0.1.0:** [EXE installer](https://github.com/ardorian666/twin-realms-release/releases/download/windows-v0.1.0/TwinRealms-Windows-x64-Setup.exe) · [Portable ZIP](https://github.com/ardorian666/twin-realms-release/releases/download/windows-v0.1.0/TwinRealms-Windows-x64-Portable.zip) · [Release notes](https://github.com/ardorian666/twin-realms-release/releases/tag/windows-v0.1.0)
 
 Choose the **installer** if you want to launch at Windows sign-in or connect automatically using the last saved settings. To run without installing, extract the full **ZIP** and open `TwinRealms.exe`. The tray icon works, but sign-in launch is unavailable in the portable copy. A VPN subscription and keys are not included; use your own WireGuard `.conf` files.
 
